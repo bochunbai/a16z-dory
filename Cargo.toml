@@ -46,7 +46,7 @@ arkworks = [
     "dep:serde",
 ]
 parallel = ["dep:rayon", "ark-ec?/parallel", "ark-ff?/parallel"]
-cache = ["arkworks", "dep:once_cell", "parallel"]
+cache = ["arkworks", "dep:once_cell"]  # Removed "parallel" to avoid nested parallelism
 disk-persistence = []
 
 [dependencies]
